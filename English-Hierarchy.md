@@ -7,6 +7,7 @@ Bot requires the following information to create a Python object:
 
 So if the user types something like:
 > Cortana, Create a Bike object with Tires, wheel sizes, bike type and gear states.
+
 The bot should create something that looks like this:
 ```
 class Bike(object):
@@ -21,7 +22,9 @@ class Bike(object):
 
 If you are missing any information, for example you just say
 > Cortana, Create a bike object for me.
+
 The bot should ask
+
 > Alright, what kind of attributes should I add?
 
 # Small talk
